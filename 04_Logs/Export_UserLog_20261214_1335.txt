@@ -1,0 +1,73 @@
+**********************
+nStart der Windows PowerShell-Aufzeichnung
+Startzeit: 20261214133542
+Benutzername: GERAET01\Benutzer
+RunAs-Benutzer: GERAET01\Benutzer
+Konfigurationsname: 
+Computer: GERAET01 (Microsoft Windows NT 10.0.26300.0)
+Hostanwendung: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Prozess-ID: 22200
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\Export_UserLog_20261214_1335.txt".
+PS C:\WINDOWS\System32> Connect-AipService
+Es wurde eine Verbindung mit dem Azure Information Protection-Dienst geöffnet.
+PS C:\WINDOWS\System32> New-Item -ItemType Directory -Path "C:\Praxis\Logs\AipUserLog" -Force
+
+
+    Verzeichnis: C:\Praxis\Logs
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        14.12.2026     13:36                AipUserLog
+
+
+PS C:\WINDOWS\System32> Get-AipServiceUserLog -Path "C:\Praxis\Logs\AipUserLog" -FromDate ([datetime]"2026-12-08") -ToDate ([datetime]"2026-12-14") -Verbose
+Zugriff auf Ihr Benutzerprotokoll wird erteilt…
+AUSFÜHRLICH: Zugriff auf Protokoll für "2026-12-07" wurde erteilt.
+Protokoll für "2026-12-07" wird heruntergeladen.
+AUSFÜHRLICH: Zugriff auf Protokoll für "2026-12-08" wurde erteilt.
+Protokoll für "2026-12-08" wird heruntergeladen.
+AUSFÜHRLICH: Zugriff auf Protokoll für "2026-12-09" wurde erteilt.
+Protokoll für "2026-12-09" wird heruntergeladen.
+Protokoll für "2026-12-07" wurde heruntergeladen. Das Protokoll ist verfügbar unter "C:\Praxis\Logs\AipUserLog\aipservicelog-2026-12-07.log".
+Protokoll für "2026-12-08" wurde heruntergeladen. Das Protokoll ist verfügbar unter "C:\Praxis\Logs\AipUserLog\aipservicelog-2026-12-08.log".
+Protokoll für "2026-12-09" wurde heruntergeladen. Das Protokoll ist verfügbar unter "C:\Praxis\Logs\AipUserLog\aipservicelog-2026-12-09.log".
+AUSFÜHRLICH: Zugriff auf Protokoll für "2026-12-10" wurde erteilt.
+Protokoll für "2026-12-10" wird heruntergeladen.
+AUSFÜHRLICH: Zugriff auf Protokoll für "2026-12-11" wurde erteilt.
+Protokoll für "2026-12-11" wird heruntergeladen.
+AUSFÜHRLICH: Benutzerprotokolle für "2026-12-12" konnten nicht heruntergeladen werden, da an diesem Datum keine Aktivität stattgefunden hat.
+Protokoll für "2026-12-10" wurde heruntergeladen. Das Protokoll ist verfügbar unter "C:\Praxis\Logs\AipUserLog\aipservicelog-2026-12-10.log".
+Protokoll für "2026-12-11" wurde heruntergeladen. Das Protokoll ist verfügbar unter "C:\Praxis\Logs\AipUserLog\aipservicelog-2026-12-11.log".
+AUSFÜHRLICH: Benutzerprotokolle für "2026-12-13" konnten nicht heruntergeladen werden, da an diesem Datum keine Aktivität stattgefunden hat.
+AUSFÜHRLICH: Benutzerprotokolle wurden erfolgreich heruntergeladen. Die Protokolle stehen unter "C:\Praxis\Logs\AipUserLog" zur Verfügung.
+PS C:\WINDOWS\System32> Get-ChildItem "C:\Praxis\Logs\AipUserLog"
+
+
+    Verzeichnis: C:\Praxis\Logs\AipUserLog
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        14.12.2026     13:36           5736 aipservicelog-2026-12-07.log
+-a----        14.12.2026     13:36           7325 aipservicelog-2026-12-08.log
+-a----        14.12.2026     13:36           5532 aipservicelog-2026-12-09.log
+-a----        14.12.2026     13:36          63716 aipservicelog-2026-12-10.log
+-a----        14.12.2026     13:36          67731 aipservicelog-2026-12-11.log
+
+
+PS C:\WINDOWS\System32> Compress-Archive -Path "C:\Praxis\Logs\AipUserLog\*" -DestinationPath "C:\Praxis\Logs\AipUserLog.zip" -Force
+PS C:\WINDOWS\System32> Stop-Transcript
+**********************
+Ende der Windows PowerShell-Aufzeichnung
+Endzeit: 20261214133621
+**********************

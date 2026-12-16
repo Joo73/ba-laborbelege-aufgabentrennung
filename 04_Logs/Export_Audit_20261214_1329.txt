@@ -1,0 +1,42 @@
+**********************
+nStart der Windows PowerShell-Aufzeichnung
+Startzeit: 20261214132940
+Benutzername: GERAET01\Benutzer
+RunAs-Benutzer: GERAET01\Benutzer
+Konfigurationsname: 
+Computer: GERAET01 (Microsoft Windows NT 10.0.26300.0)
+Hostanwendung: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Prozess-ID: 22728
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\Export_Audit_20261214_1329.txt".
+PS C:\WINDOWS\System32> Connect-ExchangeOnline -UserPrincipalName <EXTERNES-KONTO>
+
+----------------------------------------------------------------------------------------
+This V3 EXO PowerShell module contains new REST API backed Exchange Online cmdlets which doesn't require WinRM for Client-Server communication. You can now run these cmdlets after turning off WinRM Basic Auth in your client machine thus making it more secure. 
+
+Unlike the EXO* prefixed cmdlets, the cmdlets in this module support full functional parity with the RPS (V1) cmdlets.
+
+V3 cmdlets in the downloaded module are resilient to transient failures, handling retries and throttling errors inherently. 
+
+REST backed EOP and SCC cmdlets are also available in the V3 module. Similar to EXO, the cmdlets can be run without WinRM basic auth enabled. 
+
+For more information check https://aka.ms/exov3-module
+
+Starting with EXO V3.7, use the LoadCmdletHelp parameter alongside Connect-ExchangeOnline to access the Get-Help cmdlet, as it will not be loaded by default
+----------------------------------------------------------------------------------------
+PS C:\WINDOWS\System32> Search-UnifiedAuditLog -StartDate ([datetime]"2026-12-07") -EndDate ([datetime]"2026-12-15") -ResultSize 5000 | Export-Csv "C:\Praxis\Logs\UnifiedAudit.csv" -NoTypeInformation -Encoding UTF8
+PS C:\WINDOWS\System32> (Import-Csv "C:\Praxis\Logs\UnifiedAudit.csv").Count
+819
+PS C:\WINDOWS\System32> Stop-Transcript
+**********************
+Ende der Windows PowerShell-Aufzeichnung
+Endzeit: 20261214133024
+**********************

@@ -1,0 +1,12 @@
+Ausgangszustand Azure Rights Management, 08.12.2026 ca. 11:55 Uhr, Konto ga.admin (von Verfasser im Chat übermittelt, kein Start-Transcript)
+
+PS C:\WINDOWS\system32> Update-Module AIPService
+PS C:\WINDOWS\system32> Connect-AipService
+Es wurde eine Verbindung mit dem Azure Information Protection-Dienst geöffnet.
+PS C:\WINDOWS\system32> Get-AipServiceSuperUserFeature
+Disabled
+PS C:\WINDOWS\system32> Get-AipServiceSuperUser
+PS C:\WINDOWS\system32> Get-AipServiceSuperUserGroup
+
+PS C:\WINDOWS\system32> Get-AipServiceRoleBasedAdministrator
+PS C:\WINDOWS\system32>

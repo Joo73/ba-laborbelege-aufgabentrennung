@@ -1,0 +1,38 @@
+**********************
+nStart der Windows PowerShell-Aufzeichnung
+Startzeit: 20261214213535
+Benutzername: GERAET01\Benutzer
+RunAs-Benutzer: GERAET01\Benutzer
+Konfigurationsname: 
+Computer: GERAET01 (Microsoft Windows NT 10.0.26300.0)
+Hostanwendung: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Prozess-ID: 19244
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\B_Aufraeumen_20261214_2135.txt".
+PS C:\WINDOWS\System32> Connect-AipService
+Es wurde eine Verbindung mit dem Azure Information Protection-Dienst geöffnet.
+PS C:\WINDOWS\System32> Remove-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"
+"<EXTERNES-KONTO>" wurde als Superuser für den Azure Information Protection-Dienst entfernt.
+PS C:\WINDOWS\System32> Get-AipServiceSuperUser
+PS C:\WINDOWS\System32> Get-AipServiceSuperUserGroup
+<EXTERNES-KONTO>
+PS C:\WINDOWS\System32> Get-AipServiceSuperUserFeature
+Enabled
+PS C:\WINDOWS\System32> Get-Date
+
+Montag, 14. Dezember 2026 21:36:09
+
+
+PS C:\WINDOWS\System32> Stop-Transcript
+**********************
+Ende der Windows PowerShell-Aufzeichnung
+Endzeit: 20261214213614
+**********************

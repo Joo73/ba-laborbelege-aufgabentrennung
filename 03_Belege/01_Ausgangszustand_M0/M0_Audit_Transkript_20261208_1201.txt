@@ -1,0 +1,64 @@
+**********************
+nStart der Windows PowerShell-Aufzeichnung
+Startzeit: 20261208120121
+Benutzername: GERAET01\Benutzer
+RunAs-Benutzer: GERAET01\Benutzer
+Konfigurationsname: 
+Computer: GERAET01 (Microsoft Windows NT 10.0.26300.0)
+Hostanwendung: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Prozess-ID: 29956
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\S2_A_20261208_1201.txt".
+PS C:\WINDOWS\system32> Get-AdminAuditLogConfig | Format-List UnifiedAuditLogIngestionEnabled
+Get-AdminAuditLogConfig : Die Benennung "Get-AdminAuditLogConfig" wurde nicht als Name eines Cmdlet, einer Funktion, 
+einer Skriptdatei oder eines ausführbaren Programms erkannt. Überprüfen Sie die Schreibweise des Namens, oder ob der 
+Pfad korrekt ist (sofern enthalten), und wiederholen Sie den Vorgang.
+In Zeile:1 Zeichen:1
++ Get-AdminAuditLogConfig | Format-List UnifiedAuditLogIngestionEnabled
++ ~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Get-AdminAuditLogConfig:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+Get-AdminAuditLogConfig : Die Benennung "Get-AdminAuditLogConfig" wurde nicht als Name eines Cmdlet, einer Funktion,
+einer Skriptdatei oder eines ausführbaren Programms erkannt. Überprüfen Sie die Schreibweise des Namens, oder ob der
+Pfad korrekt ist (sofern enthalten), und wiederholen Sie den Vorgang.
+In Zeile:1 Zeichen:1
++ Get-AdminAuditLogConfig | Format-List UnifiedAuditLogIngestionEnabled
++ ~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Get-AdminAuditLogConfig:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32> Connect-ExchangeOnline -UserPrincipalName ga.admin@batestlabor.onmicrosoft.com
+Get-AdminAuditLogConfig | Format-List UnifiedAuditLogIngestionEnabled
+
+----------------------------------------------------------------------------------------
+This V3 EXO PowerShell module contains new REST API backed Exchange Online cmdlets which doesn't require WinRM for Client-Server communication. You can now run these cmdlets after turning off WinRM Basic Auth in your client machine thus making it more secure. 
+
+Unlike the EXO* prefixed cmdlets, the cmdlets in this module support full functional parity with the RPS (V1) cmdlets.
+
+V3 cmdlets in the downloaded module are resilient to transient failures, handling retries and throttling errors inherently. 
+
+REST backed EOP and SCC cmdlets are also available in the V3 module. Similar to EXO, the cmdlets can be run without WinRM basic auth enabled. 
+
+For more information check https://aka.ms/exov3-module
+
+Starting with EXO V3.7, use the LoadCmdletHelp parameter alongside Connect-ExchangeOnline to access the Get-Help cmdlet, as it will not be loaded by default
+----------------------------------------------------------------------------------------
+
+
+UnifiedAuditLogIngestionEnabled : True
+
+
+
+PS C:\WINDOWS\system32> Stop-Transcript
+**********************
+Ende der Windows PowerShell-Aufzeichnung
+Endzeit: 20261208120449
+**********************

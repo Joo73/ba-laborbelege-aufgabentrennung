@@ -1,0 +1,5 @@
+Time (UTC),Requestor,Action,Resource Name,Primary Target,Subject,Subject Type,Status,Ticket Number,Ticket System,Reason,CorrelationId,Original Requestor,Scoped Resource Name
+2026-12-10 18:58:26Z,breakglass1,AdminRemovePermanentGrantedRole,BA Testlabor,Global Administrator,ga.admin,User,Succeeded,,,,<ID-1431>,,
+2026-12-10 18:58:25Z,breakglass1,CreateRequestPermanentGrantedRoleRemoval,BA Testlabor,Global Administrator,ga.admin,User,Succeeded,,,,<ID-1431>,,
+2026-12-10 18:55:39Z,breakglass1,AssignPermanentEligibleRole,BA Testlabor,Global Administrator,ga.admin,User,Succeeded,,,,<ID-1432>,,
+2026-12-10 18:55:38Z,breakglass1,CreateRequestPermanentEligibleRole,BA Testlabor,Global Administrator,ga.admin,User,Succeeded,,,,<ID-1432>,,

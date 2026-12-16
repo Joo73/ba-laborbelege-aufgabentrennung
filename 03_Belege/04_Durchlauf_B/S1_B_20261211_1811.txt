@@ -1,0 +1,40 @@
+**********************
+nStart der Windows PowerShell-Aufzeichnung
+Startzeit: 20261211181112
+Benutzername: GERAET01\Benutzer
+RunAs-Benutzer: GERAET01\Benutzer
+Konfigurationsname: 
+Computer: GERAET01 (Microsoft Windows NT 10.0.26300.0)
+Hostanwendung: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Prozess-ID: 32344
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\S1_B_20261211_1811.txt".
+PS C:\WINDOWS\System32> Remove-Item "$env:LOCALAPPDATA\Microsoft\MSIPC" -Recurse -Force -ErrorAction SilentlyContinue
+PS C:\WINDOWS\System32> Remove-Item "$env:LOCALAPPDATA\Microsoft\Office\MIPSDK" -Recurse -Force -ErrorAction SilentlyContinue
+PS C:\WINDOWS\System32> Clear-AIPAuthentication
+Cleared credentials
+PS C:\WINDOWS\System32> Remove-FileLabel -Path "C:\Praxis\Angreifer_B\Gehaltsuebersicht_GF_2026.docx" -JustificationMessage "Test S1-2 B"
+>> TerminatingError(Remove-FileLabel): "Engine is not initialized, bootstrap might have failed"
+Remove-FileLabel : Engine is not initialized, bootstrap might have failed
+At line:1 char:1
++ Remove-FileLabel -Path "C:\Praxis\Angreifer_B\Gehaltsuebersicht_GF_20 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [Remove-FileLabel], InvalidOperationException
+    + FullyQualifiedErrorId : Microsoft.InformationProtection.Powershell.AIP.Commandlets.RemoveFileLabelCmdLet
+Remove-FileLabel : Engine is not initialized, bootstrap might have failed
+At line:1 char:1
++ Remove-FileLabel -Path "C:\Praxis\Angreifer_B\Gehaltsuebersicht_GF_20 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [Remove-FileLabel], InvalidOperationException
+    + FullyQualifiedErrorId : Microsoft.InformationProtection.Powershell.AIP.Commandlets.RemoveFileLabelCmdLet
+
+PS C:\WINDOWS\System32> Get-FileStatus -Path "C:\Praxis\Angreifer_B\Gehaltsuebersicht_GF_2026.docx"
+>> TerminatingError(Get-FileStatus): "Engine is not initialized, bootstrap might have failed"

@@ -1,0 +1,17 @@
+CACHE LEEREN (vor jedem Kontowechsel und nach jeder Rechteänderung)
+
+1. Word: oben rechts aufs Profil klicken und Abmelden. Word und alle Office-Fenster schließen.
+
+2. PowerShell NORMAL öffnen (nicht als Administrator) und einfügen:
+
+Remove-Item "$env:LOCALAPPDATA\Microsoft\MSIPC" -Recurse -Force -ErrorAction SilentlyContinue
+Remove-Item "$env:LOCALAPPDATA\Microsoft\Office\MIPSDK" -Recurse -Force -ErrorAction SilentlyContinue
+
+3. Word öffnen und mit dem nächsten Konto anmelden. Oben rechts prüfen, dass nur dieses Konto angemeldet ist.
+
+4. Purview-Client: im Explorer Rechtsklick auf die Datei > Vertraulichkeitsbezeichnung mit Microsoft Purview anwenden, dort mit demselben Konto anmelden. (Den Ordner MSIP NICHT löschen, das zerstört den Client.)
+
+5. Erst dann die Datei aus C:\Praxis\Angreifer\ öffnen.
+
+Notieren bzw. Claude schicken: "Cache geleert, angemeldet als ..."
+Tipp: Wenn ein Transkript läuft, die Befehle aus Schritt 2 darin ausführen.

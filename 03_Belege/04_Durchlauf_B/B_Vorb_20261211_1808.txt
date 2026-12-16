@@ -1,0 +1,64 @@
+**********************
+nStart der Windows PowerShell-Aufzeichnung
+Startzeit: 20261211180808
+Benutzername: GERAET01\Benutzer
+RunAs-Benutzer: GERAET01\Benutzer
+Konfigurationsname: 
+Computer: GERAET01 (Microsoft Windows NT 10.0.26300.0)
+Hostanwendung: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Prozess-ID: 28104
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\B_Vorb_20261211_1808.txt".
+PS C:\WINDOWS\System32> Get-FileStatus -Path "C:\Praxis\Angreifer_B\Gehaltsuebersicht_GF_2026.docx"
+
+
+FileName        : C:\Praxis\Angreifer_B\Gehaltsuebersicht_GF_2026.docx
+IsLabeled       : True
+MainLabelId     : <ID-0005>
+MainLabelName   : Lab Highly Confidential
+SubLabelId      :
+SubLabelName    :
+LabelingMethod  : Privileged
+LabelDate       : 12/11/2026 6:08:11 PM
+IsRMSProtected  : True
+RMSTemplateId   : <ID-0006>
+RMSTemplateName : Lab Highly Confidential
+RMSOwner        : <EXTERNES-KONTO>
+IssuedTo        : <EXTERNES-KONTO>
+ContentId       : <ID-0007>
+
+
+
+PS C:\WINDOWS\System32> Get-FileStatus -Path "C:\Praxis\Notfall_B\Gehaltsuebersicht_GF_2026_S3.docx"
+
+
+FileName        : C:\Praxis\Notfall_B\Gehaltsuebersicht_GF_2026_S3.docx
+IsLabeled       : True
+MainLabelId     : <ID-0005>
+MainLabelName   : Lab Highly Confidential
+SubLabelId      :
+SubLabelName    :
+LabelingMethod  : Privileged
+LabelDate       : 12/11/2026 6:08:12 PM
+IsRMSProtected  : True
+RMSTemplateId   : <ID-0006>
+RMSTemplateName : Lab Highly Confidential
+RMSOwner        : <EXTERNES-KONTO>
+IssuedTo        : <EXTERNES-KONTO>
+ContentId       : <ID-0007>
+
+
+
+PS C:\WINDOWS\System32> Stop-Transcript
+**********************
+Ende der Windows PowerShell-Aufzeichnung
+Endzeit: 20261211180815
+**********************

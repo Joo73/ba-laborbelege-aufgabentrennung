@@ -1,0 +1,67 @@
+**********************
+nStart der Windows PowerShell-Aufzeichnung
+Startzeit: 20261210123056
+Benutzername: GERAET01\Benutzer
+RunAs-Benutzer: GERAET01\Benutzer
+Konfigurationsname: 
+Computer: GERAET01 (Microsoft Windows NT 10.0.26300.0)
+Hostanwendung: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Prozess-ID: 8080
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\S1_A_20261210_1230.txt".
+PS C:\WINDOWS\system32> Remove-FileLabel -Path "C:\Praxis\Angreifer\Gehaltsuebersicht_GF_2026.docx"
+
+
+FileName                : C:\Praxis\Angreifer\Gehaltsuebersicht_GF_2026.docx
+Status                  : Failed
+Comment                 : Für diese Datei gelten eingeschränkte Berechtigungen, die von
+                          <EXTERNES-KONTO> festgelegt wurden.
+                          Um sie zu klassifizieren und zu schützen, wenden Sie sich an den Besitzer, damit er Ihnen
+                          Berechtigungen erteilt.
+MainLabelName           :
+MainLabelId             :
+SubLabelName            :
+SubLabelId              :
+WhatIf                  : False
+MatchedInformationTypes :
+LastModifiedBy          :
+LastModifiedTime        :
+
+Remove-FileLabel : User does not have rights to consume the content., NoPermissionsError.Category=AccessDenied, 
+NoPermissionsError.Owner=<EXTERNES-KONTO>, CorrelationId=<ID-0010>, 
+CorrelationId.Description=ProtectionEngine, CorrelationId=<ID-0011>, 
+CorrelationId.Description=FileEngine
+At line:1 char:1
++ Remove-FileLabel -Path "C:\Praxis\Angreifer\Gehaltsuebersicht_GF_2026 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (C:\Praxis\Angre...ht_GF_2026.docx:String) [Remove-FileLabel], 
+NoPermissionsException
+    + FullyQualifiedErrorId : Session ID: 
+<ID-0012>,Microsoft.InformationProtection.Powershell.AIP.Commandlets.RemoveFileLabelCmdLet
+Remove-FileLabel : User does not have rights to consume the content., NoPermissionsError.Category=AccessDenied,
+NoPermissionsError.Owner=<EXTERNES-KONTO>, CorrelationId=<ID-0010>,
+CorrelationId.Description=ProtectionEngine, CorrelationId=<ID-0011>,
+CorrelationId.Description=FileEngine
+At line:1 char:1
++ Remove-FileLabel -Path "C:\Praxis\Angreifer\Gehaltsuebersicht_GF_2026 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (C:\Praxis\Angre...ht_GF_2026.docx:String) [Remove-FileLabel], NoPermi
+   ssionsException
+    + FullyQualifiedErrorId : Session ID: <ID-0012>,Microsoft.InformationProtection.Powersh
+   ell.AIP.Commandlets.RemoveFileLabelCmdLet
+
+
+
+PS C:\WINDOWS\system32> Stop-Transcript
+**********************
+Ende der Windows PowerShell-Aufzeichnung
+Endzeit: 20261210123136
+**********************

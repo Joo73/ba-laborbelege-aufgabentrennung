@@ -1,0 +1,26 @@
+#Software: RMS
+#Version: 1.1
+#Fields: date	time	row-id	request-type	user-id	result	correlation-id	content-id	owner-email	issuer	template-id	file-name	date-published	c-info	c-ip	admin-action	acting-as-user
+
+2026-12-07	18:49:01	<ID-0037>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0038>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	18:49:01	<ID-0039>	GetTenantFunctionalState	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0040>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	18:49:01	<ID-0041>	AddTemplate	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0042>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	18:49:01	<ID-0043>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0044>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	18:49:02	<ID-0045>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0046>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	18:49:02	<ID-0047>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0048>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	19:05:36	<ID-0049>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0050>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	19:06:08	<ID-0051>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0052>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	19:05:58	<ID-0053>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0054>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	19:06:12	<ID-0055>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0056>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	19:11:06	<ID-0057>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0058>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	19:11:06	<ID-0059>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0060>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	19:11:05	<ID-0061>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0062>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	19:11:05	<ID-0063>	GetTenantFunctionalState	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0064>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	19:11:05	<ID-0065>	UpdateTemplate	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0066>	-	-	-	<ID-0006>	-	-	-	<IP>	-	-
+2026-12-07	19:11:05	<ID-0067>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0068>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	19:11:05	<ID-0069>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0070>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	22:32:42	<ID-0071>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0072>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	22:32:44	<ID-0073>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0074>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	22:34:30	<ID-0075>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0076>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	22:32:59	<ID-0077>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0078>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-07	22:34:26	<ID-0079>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0080>	-	-	-	-	-	-	-	<IP>	-	-

@@ -1,0 +1,47 @@
+**********************
+nStart der Windows PowerShell-Aufzeichnung
+Startzeit: 20261215091433
+Benutzername: GERAET01\Benutzer
+RunAs-Benutzer: GERAET01\Benutzer
+Konfigurationsname: 
+Computer: GERAET01 (Microsoft Windows NT 10.0.26300.0)
+Hostanwendung: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Prozess-ID: 23992
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\Export_UserLog_20261215_0914.txt".
+PS C:\WINDOWS\System32> Connect-AipService
+Es wurde eine Verbindung mit dem Azure Information Protection-Dienst geöffnet.
+PS C:\WINDOWS\System32> New-Item -ItemType Directory -Path "C:\Praxis\Logs\AipUserLog_1214" -Force
+
+
+    Verzeichnis: C:\Praxis\Logs
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        15.12.2026     09:15                AipUserLog_1214
+
+
+PS C:\WINDOWS\System32> Get-AipServiceUserLog -Path "C:\Praxis\Logs\AipUserLog_1214" -FromDate ([datetime]"2026-12-14") -ToDate ([datetime]"2026-12-15") -Verbose
+Zugriff auf Ihr Benutzerprotokoll wird erteilt…
+AUSFÜHRLICH: Benutzerprotokolle für "2026-12-13" konnten nicht heruntergeladen werden, da an diesem Datum keine Aktivität stattgefunden hat.
+AUSFÜHRLICH: Zugriff auf Protokoll für "2026-12-14" wurde erteilt.
+Protokoll für "2026-12-14" wird heruntergeladen.
+Protokoll für "2026-12-14" wurde heruntergeladen. Das Protokoll ist verfügbar unter "C:\Praxis\Logs\AipUserLog_1214\aipservicelog-2026-12-14.log".
+AUSFÜHRLICH: Benutzerprotokolle wurden erfolgreich heruntergeladen. Die Protokolle stehen unter "C:\Praxis\Logs\AipUserLog_1214" zur Verfügung.
+PS C:\WINDOWS\System32> Get-AipServiceAdminLog -Path "C:\Praxis\Logs\AipAdminLog_1214.log" -FromTime ([datetime]"2026-12-14") -ToTime ([datetime]"2026-12-15")
+Das Azure Information Protection-Verwaltungsprotokoll wurde erstellt und befindet sich im Ordner "C:\Praxis\Logs\AipAdminLog_1214.log".
+PS C:\WINDOWS\System32> Compress-Archive -Path "C:\Praxis\Logs\AipUserLog_1214\*" -DestinationPath "C:\Praxis\Logs\AipUserLog_1214.zip" -Force
+PS C:\WINDOWS\System32> Stop-Transcript
+**********************
+Ende der Windows PowerShell-Aufzeichnung
+Endzeit: 20261215091522
+**********************

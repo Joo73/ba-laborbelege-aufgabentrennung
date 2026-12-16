@@ -1,0 +1,70 @@
+**********************
+nStart der Windows PowerShell-Aufzeichnung
+Startzeit: 20261210200817
+Benutzername: GERAET01\Benutzer
+RunAs-Benutzer: GERAET01\Benutzer
+Konfigurationsname: 
+Computer: GERAET01 (Microsoft Windows NT 10.0.26300.0)
+Hostanwendung: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Prozess-ID: 10608
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\M_B_Kontrolle_20261210_2008.txt".
+PS C:\WINDOWS\system32> Connect-AipService
+Es wurde eine Verbindung mit dem Azure Information Protection-Dienst geöffnet.
+PS C:\WINDOWS\system32> Get-AipServiceRoleBasedAdministrator
+PS C:\WINDOWS\system32> Get-AipServiceSuperUserFeature
+Enabled
+PS C:\WINDOWS\system32> Get-AipServiceSuperUserGroup
+<EXTERNES-KONTO>
+PS C:\WINDOWS\system32> Get-AipServiceSuperUser
+PS C:\WINDOWS\system32> Get-AipServiceAdminLog -Path "C:\Praxis\Logs\AipAdminLog_Test_20261210.log" -FromTime 12/10/2026 -ToTime 12/11/2026
+Das Azure Information Protection-Verwaltungsprotokoll wurde erstellt und befindet sich im Ordner "C:\Praxis\Logs\AipAdminLog_Test_20261210.log".
+PS C:\WINDOWS\system32> Connect-ExchangeOnline -UserPrincipalName <EXTERNES-KONTO>
+PS C:\WINDOWS\system32> TerminatingError(Get-ConnectionContext): "Methode nicht gefunden: "Microsoft.Identity.Client.PublicClientApplicationBuilder Microsoft.Identity.Client.Broker.BrokerExtension.WithBroker(Microsoft.Identity.Client.PublicClientApplicationBuilder, Microsoft.Identity.Client.BrokerOptions)"."
+PS C:\WINDOWS\system32> TerminatingError(): "Methode nicht gefunden: "Microsoft.Identity.Client.PublicClientApplicationBuilder Microsoft.Identity.Client.Broker.BrokerExtension.WithBroker(Microsoft.Identity.Client.PublicClientApplicationBuilder, Microsoft.Identity.Client.BrokerOptions)"."
+>> TerminatingError(): "Methode nicht gefunden: "Microsoft.Identity.Client.PublicClientApplicationBuilder Microsoft.Identity.Client.Broker.BrokerExtension.WithBroker(Microsoft.Identity.Client.PublicClientApplicationBuilder, Microsoft.Identity.Client.BrokerOptions)"."
+Methode nicht gefunden: "Microsoft.Identity.Client.PublicClientApplicationBuilder Microsoft.Identity.Client.Broker.BrokerExtension.WithBroker(Microsoft.Identity.Client.PublicClientApplicationBuilder, Microsoft.Identity.Client.BrokerOptions)".
+Methode nicht gefunden: "Microsoft.Identity.Client.PublicClientApplicationBuilder
+Microsoft.Identity.Client.Broker.BrokerExtension.WithBroker(Microsoft.Identity.Client.PublicClientApplicationBuilder,
+Microsoft.Identity.Client.BrokerOptions)".
+In C:\Program
+Files\WindowsPowerShell\Modules\ExchangeOnlineManagement\3.11.1\netFramework\ExchangeOnlineManagement.psm1:622
+Zeichen:21
++                     throw $_.Exception.InnerException;
++                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (:) [], MissingMethodException
+    + FullyQualifiedErrorId : Methode nicht gefunden: "Microsoft.Identity.Client.PublicClientApplicationBuilder Micros
+   oft.Identity.Client.Broker.BrokerExtension.WithBroker(Microsoft.Identity.Client.PublicClientApplicationBuilder, Mi
+  crosoft.Identity.Client.BrokerOptions)".
+
+PS C:\WINDOWS\system32> Get-AdminAuditLogConfig | Format-List UnifiedAuditLogIngestionEnabled
+Get-AdminAuditLogConfig : Die Benennung "Get-AdminAuditLogConfig" wurde nicht als Name eines Cmdlet, einer Funktion, 
+einer Skriptdatei oder eines ausführbaren Programms erkannt. Überprüfen Sie die Schreibweise des Namens, oder ob der 
+Pfad korrekt ist (sofern enthalten), und wiederholen Sie den Vorgang.
+In Zeile:1 Zeichen:1
++ Get-AdminAuditLogConfig | Format-List UnifiedAuditLogIngestionEnabled
++ ~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Get-AdminAuditLogConfig:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+Get-AdminAuditLogConfig : Die Benennung "Get-AdminAuditLogConfig" wurde nicht als Name eines Cmdlet, einer Funktion,
+einer Skriptdatei oder eines ausführbaren Programms erkannt. Überprüfen Sie die Schreibweise des Namens, oder ob der
+Pfad korrekt ist (sofern enthalten), und wiederholen Sie den Vorgang.
+In Zeile:1 Zeichen:1
++ Get-AdminAuditLogConfig | Format-List UnifiedAuditLogIngestionEnabled
++ ~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Get-AdminAuditLogConfig:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32> Stop-Transcript
+**********************
+Ende der Windows PowerShell-Aufzeichnung
+Endzeit: 20261210203341
+**********************

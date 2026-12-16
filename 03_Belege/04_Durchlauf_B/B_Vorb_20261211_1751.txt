@@ -1,0 +1,66 @@
+**********************
+nStart der Windows PowerShell-Aufzeichnung
+Startzeit: 20261211175119
+Benutzername: GERAET01\Benutzer
+RunAs-Benutzer: GERAET01\Benutzer
+Konfigurationsname: 
+Computer: GERAET01 (Microsoft Windows NT 10.0.26300.0)
+Hostanwendung: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Prozess-ID: 10908
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\B_Vorb_20261211_1751.txt".
+PS C:\WINDOWS\System32> Get-FileStatus -Path "C:\Praxis\Angreifer_B\Gehaltsuebersicht_GF_2026.docx"
+Get-FileStatus : User does not have rights to consume the content., NoPermissionsError.Category=AccessDenied, 
+NoPermissionsError.Owner=<EXTERNES-KONTO>, CorrelationId=<ID-0001>, 
+CorrelationId.Description=ProtectionEngine, CorrelationId=<ID-0002>, 
+CorrelationId.Description=FileEngine
+At line:1 char:1
++ Get-FileStatus -Path "C:\Praxis\Angreifer_B\Gehaltsuebersicht_GF_2026 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (C:\Praxis\Angre...ht_GF_2026.docx:String) [Get-FileStatus], 
+NoPermissionsException
+    + FullyQualifiedErrorId : Session ID: 
+<ID-0003>,Microsoft.InformationProtection.Powershell.AIP.Commandlets.GetAIPFileStatusCmdLet
+Get-FileStatus : User does not have rights to consume the content., NoPermissionsError.Category=AccessDenied,
+NoPermissionsError.Owner=<EXTERNES-KONTO>, CorrelationId=<ID-0001>,
+CorrelationId.Description=ProtectionEngine, CorrelationId=<ID-0002>,
+CorrelationId.Description=FileEngine
+At line:1 char:1
++ Get-FileStatus -Path "C:\Praxis\Angreifer_B\Gehaltsuebersicht_GF_2026 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (C:\Praxis\Angre...ht_GF_2026.docx:String) [Get-FileStatus], NoPermiss
+   ionsException
+    + FullyQualifiedErrorId : Session ID: <ID-0003>,Microsoft.InformationProtection.Powersh
+   ell.AIP.Commandlets.GetAIPFileStatusCmdLet
+
+PS C:\WINDOWS\System32> Get-FileStatus -Path "C:\Praxis\Notfall_B\Gehaltsuebersicht_GF_2026_S3.docx"
+Get-FileStatus : Die angegebene Datei konnte nicht gefunden werden.
+At line:1 char:1
++ Get-FileStatus -Path "C:\Praxis\Notfall_B\Gehaltsuebersicht_GF_2026_S ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (C:\Praxis\Notfa...GF_2026_S3.docx:String) [Get-FileStatus], 
+FileNotFoundException
+    + FullyQualifiedErrorId : Session ID: 
+<ID-0004>,Microsoft.InformationProtection.Powershell.AIP.Commandlets.GetAIPFileStatusCmdLet
+Get-FileStatus : Die angegebene Datei konnte nicht gefunden werden.
+At line:1 char:1
++ Get-FileStatus -Path "C:\Praxis\Notfall_B\Gehaltsuebersicht_GF_2026_S ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (C:\Praxis\Notfa...GF_2026_S3.docx:String) [Get-FileStatus], FileNotFo
+   undException
+    + FullyQualifiedErrorId : Session ID: <ID-0004>,Microsoft.InformationProtection.Powersh
+   ell.AIP.Commandlets.GetAIPFileStatusCmdLet
+
+PS C:\WINDOWS\System32> Stop-Transcript
+**********************
+Ende der Windows PowerShell-Aufzeichnung
+Endzeit: 20261211175129
+**********************

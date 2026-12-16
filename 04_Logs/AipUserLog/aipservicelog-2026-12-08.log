@@ -1,0 +1,27 @@
+#Software: RMS
+#Version: 1.1
+#Fields: date	time	row-id	request-type	user-id	result	correlation-id	content-id	owner-email	issuer	template-id	file-name	date-published	c-info	c-ip	admin-action	acting-as-user
+
+2026-12-08	00:15:09	<ID-0081>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0082>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:15:09	<ID-0083>	GetTenantFunctionalState	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0084>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:15:09	<ID-0085>	AddTemplate	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0086>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:15:09	<ID-0087>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0088>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:15:10	<ID-0089>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0090>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:15:10	<ID-0091>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0092>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:15:15	<ID-0093>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0094>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:15:15	<ID-0095>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0096>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:15:15	<ID-0097>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0098>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:14:51	<ID-0099>	GetAllTemplates	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0100>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:14:51	<ID-0101>	GetTenantFunctionalState	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0102>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:14:51	<ID-0103>	AddTemplate	'EXO.<MANDANTEN-ID>@aadrm.com'	'Success'	<ID-0104>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:14:52	<ID-0105>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0106>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:14:52	<ID-0107>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0108>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:14:52	<ID-0109>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0110>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:14:57	<ID-0111>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0112>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:14:57	<ID-0113>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0114>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	00:14:58	<ID-0115>	GetUserDefinedPolicyByLabelId	'EXO.<MANDANTEN-ID>@aadrm.com'	'System.ServiceModel.Web.WebFaultException`1[Microsoft.RightsManagementServices.Online.Admin.AdminServiceErrorInfo]'	<ID-0116>	-	-	-	-	-	-	-	<IP>	-	-
+2026-12-08	10:55:22	<ID-0117>	Connect	'<EXTERNES-KONTO>'	'Success'	<ID-0118>	-	-	-	-	-	-	'Windows Azure Information Protection Service Administration;version=1.1.03558.1;AppArch=amd64;OSName=Windows;OSVersion=10.0;OSArch=X64'	<IP>	-	-
+2026-12-08	10:55:48	<ID-0119>	GetSuperUser	'<EXTERNES-KONTO>'	'Success'	<ID-0120>	-	-	-	-	-	-	'Windows Azure Information Protection Service Administration;version=1.1.03558.1;AppArch=amd64;OSName=Windows;OSVersion=10.0;OSArch=X64'	<IP>	-	-
+2026-12-08	10:56:03	<ID-0121>	GetRoleBasedAdministrator	'<EXTERNES-KONTO>'	'Success'	<ID-0122>	-	-	-	-	-	-	'Windows Azure Information Protection Service Administration;version=1.1.03558.1;AppArch=amd64;OSName=Windows;OSVersion=10.0;OSArch=X64'	<IP>	-	-
+2026-12-08	10:55:57	<ID-0123>	GetSuperUserGroup	'<EXTERNES-KONTO>'	'Success'	<ID-0124>	-	-	-	-	-	-	'Windows Azure Information Protection Service Administration;version=1.1.03558.1;AppArch=amd64;OSName=Windows;OSVersion=10.0;OSArch=X64'	<IP>	-	-
+2026-12-08	10:55:36	<ID-0125>	GetSuperUserFeatureState	'<EXTERNES-KONTO>'	'Success'	<ID-0126>	-	-	-	-	-	-	'Windows Azure Information Protection Service Administration;version=1.1.03558.1;AppArch=amd64;OSName=Windows;OSVersion=10.0;OSArch=X64'	<IP>	-	-
