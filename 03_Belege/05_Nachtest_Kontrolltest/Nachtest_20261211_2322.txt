@@ -19,8 +19,8 @@ SerializationVersion: 1.1.0.1
 Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\Nachtest_20261211_2322.txt".
 PS C:\WINDOWS\System32> Connect-AipService
 Es wurde eine Verbindung mit dem Azure Information Protection-Dienst geöffnet.
-PS C:\WINDOWS\System32> Remove-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"
-"<EXTERNES-KONTO>" wurde als Superuser für den Azure Information Protection-Dienst entfernt.
+PS C:\WINDOWS\System32> Remove-AipServiceSuperUser -EmailAddress "ga.admin@BATestlabor.onmicrosoft.com"
+"ga.admin@BATestlabor.onmicrosoft.com" wurde als Superuser für den Azure Information Protection-Dienst entfernt.
 PS C:\WINDOWS\System32> Get-AipServiceSuperUser
 PS C:\WINDOWS\System32> Stop-Transcript
 **********************

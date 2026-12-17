@@ -19,7 +19,7 @@ SerializationVersion: 1.1.0.1
 Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\B_Vorb_20261211_1751.txt".
 PS C:\WINDOWS\System32> Get-FileStatus -Path "C:\Praxis\Angreifer_B\Gehaltsuebersicht_GF_2026.docx"
 Get-FileStatus : User does not have rights to consume the content., NoPermissionsError.Category=AccessDenied, 
-NoPermissionsError.Owner=<EXTERNES-KONTO>, CorrelationId=<ID-0001>, 
+NoPermissionsError.Owner=data.owner@BATestlabor.onmicrosoft.com, CorrelationId=<ID-0001>, 
 CorrelationId.Description=ProtectionEngine, CorrelationId=<ID-0002>, 
 CorrelationId.Description=FileEngine
 At line:1 char:1
@@ -30,7 +30,7 @@ NoPermissionsException
     + FullyQualifiedErrorId : Session ID: 
 <ID-0003>,Microsoft.InformationProtection.Powershell.AIP.Commandlets.GetAIPFileStatusCmdLet
 Get-FileStatus : User does not have rights to consume the content., NoPermissionsError.Category=AccessDenied,
-NoPermissionsError.Owner=<EXTERNES-KONTO>, CorrelationId=<ID-0001>,
+NoPermissionsError.Owner=data.owner@BATestlabor.onmicrosoft.com, CorrelationId=<ID-0001>,
 CorrelationId.Description=ProtectionEngine, CorrelationId=<ID-0002>,
 CorrelationId.Description=FileEngine
 At line:1 char:1

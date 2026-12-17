@@ -994,11 +994,11 @@ End TemplateProperties
 2026-12-08T00:15:15	EXO.<MANDANTEN-ID>@aadrm.com	GetUserDefinedPolicyByLabelId -labelId <ID-0036>	Error	Not Found
 2026-12-08T00:15:15	EXO.<MANDANTEN-ID>@aadrm.com	GetUserDefinedPolicyByLabelId -labelId <ID-0036>	Error	Not Found
 2026-12-08T00:15:16	EXO.<MANDANTEN-ID>@aadrm.com	GetUserDefinedPolicyByLabelId -labelId <ID-0036>	Error	Not Found
-2026-12-08T10:55:22	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-08T10:55:36	<EXTERNES-KONTO>	GetSuperUserFeatureState	Passed	Disabled
-2026-12-08T10:55:48	<EXTERNES-KONTO>	GetSuperUser	Passed	<NULL>
-2026-12-08T10:55:57	<EXTERNES-KONTO>	GetSuperUserGroup	Passed	<NULL>
-2026-12-08T10:56:03	<EXTERNES-KONTO>	GetRoleBasedAdministrator -version <NULL> -role <NULL>	Passed	<NULL>
+2026-12-08T10:55:22	ga.admin@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-08T10:55:36	ga.admin@BATestlabor.onmicrosoft.com	GetSuperUserFeatureState	Passed	Disabled
+2026-12-08T10:55:48	ga.admin@BATestlabor.onmicrosoft.com	GetSuperUser	Passed	<NULL>
+2026-12-08T10:55:57	ga.admin@BATestlabor.onmicrosoft.com	GetSuperUserGroup	Passed	<NULL>
+2026-12-08T10:56:03	ga.admin@BATestlabor.onmicrosoft.com	GetRoleBasedAdministrator -version <NULL> -role <NULL>	Passed	<NULL>
 2026-12-09T00:30:50	EXO.<MANDANTEN-ID>@aadrm.com	GetTenantFunctionalState	Passed	Enabled
 2026-12-09T00:30:50	EXO.<MANDANTEN-ID>@aadrm.com	UpdateTemplate -templateProperties <ID-0006>	Passed	Begin TemplateProperties
 TemplateID = <ID-0006>
@@ -3046,10 +3046,10 @@ AbacEnabled: False
 InformationProtectionAttributeRequired: False
 End TemplateProperties
 
-2026-12-10T11:52:04	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-10T11:52:05	<EXTERNES-KONTO>	SetSuperUserFeatureState -state Enabled	Passed	True
-2026-12-10T11:52:05	<EXTERNES-KONTO>	GetSuperUserFeatureState	Passed	Disabled
-2026-12-10T11:52:13	<EXTERNES-KONTO>	GetSuperUser	Passed	<NULL>
+2026-12-10T11:52:04	ga.admin@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-10T11:52:05	ga.admin@BATestlabor.onmicrosoft.com	SetSuperUserFeatureState -state Enabled	Passed	True
+2026-12-10T11:52:05	ga.admin@BATestlabor.onmicrosoft.com	GetSuperUserFeatureState	Passed	Disabled
+2026-12-10T11:52:13	ga.admin@BATestlabor.onmicrosoft.com	GetSuperUser	Passed	<NULL>
 2026-12-10T11:53:59	EXO.<MANDANTEN-ID>@aadrm.com	GetAllTemplates	Passed	Begin TemplateProperties
 TemplateID = <ID-0028>
 Status = Published
@@ -3564,16 +3564,16 @@ End TemplateProperties
 2026-12-10T11:54:03	EXO.<MANDANTEN-ID>@aadrm.com	GetUserDefinedPolicyByLabelId -labelId <ID-0035>	Error	Not Found
 2026-12-10T11:54:03	EXO.<MANDANTEN-ID>@aadrm.com	GetUserDefinedPolicyByLabelId -labelId <ID-0035>	Error	Not Found
 2026-12-10T11:54:03	EXO.<MANDANTEN-ID>@aadrm.com	GetUserDefinedPolicyByLabelId -labelId <ID-0035>	Error	Not Found
-2026-12-10T11:54:44	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-10T11:54:44	<EXTERNES-KONTO>	AddSuperUser -id <EXTERNES-KONTO> -type <NULL>	Passed	True
-2026-12-10T11:54:48	<EXTERNES-KONTO>	GetSuperUser	Passed	<EXTERNES-KONTO>
-2026-12-10T12:00:41	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-10T12:00:41	<EXTERNES-KONTO>	SetSuperUserFeatureState -state Enabled	Passed	True
-2026-12-10T12:00:42	<EXTERNES-KONTO>	AddSuperUser -id <EXTERNES-KONTO> -type <NULL>	Passed	True
-2026-12-10T12:01:07	<EXTERNES-KONTO>	GetSuperUser	Passed	<EXTERNES-KONTO>, <EXTERNES-KONTO>
-2026-12-10T12:05:44	<EXTERNES-KONTO>	RemoveSuperUser -id <EXTERNES-KONTO>	Passed	True
-2026-12-10T12:06:08	<EXTERNES-KONTO>	RemoveSuperUser -id <EXTERNES-KONTO>	Passed	True
-2026-12-10T12:12:09	<EXTERNES-KONTO>	GetSuperUser	Passed	<NULL>
+2026-12-10T11:54:44	ga.admin@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-10T11:54:44	ga.admin@BATestlabor.onmicrosoft.com	AddSuperUser -id ga.admin@BATestlabor.onmicrosoft.com -type <NULL>	Passed	True
+2026-12-10T11:54:48	ga.admin@BATestlabor.onmicrosoft.com	GetSuperUser	Passed	ga.admin@BATestlabor.onmicrosoft.com
+2026-12-10T12:00:41	breakglass1@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-10T12:00:41	breakglass1@BATestlabor.onmicrosoft.com	SetSuperUserFeatureState -state Enabled	Passed	True
+2026-12-10T12:00:42	breakglass1@BATestlabor.onmicrosoft.com	AddSuperUser -id breakglass1@BATestlabor.onmicrosoft.com -type <NULL>	Passed	True
+2026-12-10T12:01:07	breakglass1@BATestlabor.onmicrosoft.com	GetSuperUser	Passed	ga.admin@BATestlabor.onmicrosoft.com, breakglass1@BATestlabor.onmicrosoft.com
+2026-12-10T12:05:44	breakglass1@BATestlabor.onmicrosoft.com	RemoveSuperUser -id breakglass1@BATestlabor.onmicrosoft.com	Passed	True
+2026-12-10T12:06:08	breakglass1@BATestlabor.onmicrosoft.com	RemoveSuperUser -id ga.admin@BATestlabor.onmicrosoft.com	Passed	True
+2026-12-10T12:12:09	breakglass1@BATestlabor.onmicrosoft.com	GetSuperUser	Passed	<NULL>
 2026-12-10T12:56:17	EXO.<MANDANTEN-ID>@aadrm.com	GetAllTemplates	Passed	Begin TemplateProperties
 TemplateID = <ID-0028>
 Status = Published
@@ -4866,39 +4866,39 @@ InformationProtectionAttributeRequired: False
 End TemplateProperties
 
 2026-12-10T13:13:26	EXO.<MANDANTEN-ID>@aadrm.com	GetUserDefinedPolicyByLabelId -labelId <ID-0035>	Error	Not Found
-2026-12-10T13:37:10	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-10T13:37:25	<EXTERNES-KONTO>	AddSuperUser -id <EXTERNES-KONTO> -type <NULL>	Passed	True
-2026-12-10T13:37:28	<EXTERNES-KONTO>	GetSuperUser	Passed	<EXTERNES-KONTO>
-2026-12-10T13:44:29	<EXTERNES-KONTO>	RemoveSuperUser -id <EXTERNES-KONTO>	Passed	True
-2026-12-10T13:44:30	<EXTERNES-KONTO>	SetSuperUserFeatureState -state Disabled	Passed	True
-2026-12-10T13:44:33	<EXTERNES-KONTO>	GetSuperUserFeatureState	Passed	Disabled
-2026-12-10T17:09:26	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-10T17:09:27	<EXTERNES-KONTO>	SetSuperUserGroup -id <EXTERNES-KONTO>	Passed	True
-2026-12-10T17:09:27	<EXTERNES-KONTO>	SetSuperUserFeatureState -state Enabled	Passed	True
-2026-12-10T17:09:28	<EXTERNES-KONTO>	GetSuperUserGroup	Passed	<EXTERNES-KONTO>
-2026-12-10T17:09:28	<EXTERNES-KONTO>	GetSuperUserFeatureState	Passed	Enabled
-2026-12-10T17:15:08	<EXTERNES-KONTO>	GetSuperUser	Passed	<NULL>
-2026-12-10T19:11:12	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-10T19:11:13	<EXTERNES-KONTO>	GetRoleBasedAdministrator -version <NULL> -role <NULL>	Passed	<NULL>
-2026-12-10T19:11:13	<EXTERNES-KONTO>	GetSuperUserFeatureState	Passed	Enabled
-2026-12-10T19:11:14	<EXTERNES-KONTO>	GetSuperUser	Passed	<NULL>
-2026-12-10T19:11:14	<EXTERNES-KONTO>	GetAuditLog -fromTime 10/11/2026 22:00:00 -toTime 11/11/2026 23:00:00	Passed	Microsoft.RightsManagementServices.Online.Admin.AuditLog
-2026-12-10T19:11:14	<EXTERNES-KONTO>	GetSuperUserGroup	Passed	<EXTERNES-KONTO>
-2026-12-11T17:29:19	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T17:29:23	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T17:29:26	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T17:29:52	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T17:29:56	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T17:29:59	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T17:31:05	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T17:31:09	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T17:31:12	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T17:49:10	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T17:49:13	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T17:49:16	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T18:09:33	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-11T18:09:43	<EXTERNES-KONTO>	AddSuperUser -id <EXTERNES-KONTO> -type <NULL>	Passed	True
-2026-12-11T18:09:51	<EXTERNES-KONTO>	GetSuperUser	Passed	<EXTERNES-KONTO>
+2026-12-10T13:37:10	ga.admin@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-10T13:37:25	ga.admin@BATestlabor.onmicrosoft.com	AddSuperUser -id ga.admin@BATestlabor.onmicrosoft.com -type <NULL>	Passed	True
+2026-12-10T13:37:28	ga.admin@BATestlabor.onmicrosoft.com	GetSuperUser	Passed	ga.admin@BATestlabor.onmicrosoft.com
+2026-12-10T13:44:29	ga.admin@BATestlabor.onmicrosoft.com	RemoveSuperUser -id ga.admin@BATestlabor.onmicrosoft.com	Passed	True
+2026-12-10T13:44:30	ga.admin@BATestlabor.onmicrosoft.com	SetSuperUserFeatureState -state Disabled	Passed	True
+2026-12-10T13:44:33	ga.admin@BATestlabor.onmicrosoft.com	GetSuperUserFeatureState	Passed	Disabled
+2026-12-10T17:09:26	ga.admin@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-10T17:09:27	ga.admin@BATestlabor.onmicrosoft.com	SetSuperUserGroup -id SG-RMS-SuperUser@BATestlabor.onmicrosoft.com	Passed	True
+2026-12-10T17:09:27	ga.admin@BATestlabor.onmicrosoft.com	SetSuperUserFeatureState -state Enabled	Passed	True
+2026-12-10T17:09:28	ga.admin@BATestlabor.onmicrosoft.com	GetSuperUserGroup	Passed	SG-RMS-SuperUser@BATestlabor.onmicrosoft.com
+2026-12-10T17:09:28	ga.admin@BATestlabor.onmicrosoft.com	GetSuperUserFeatureState	Passed	Enabled
+2026-12-10T17:15:08	ga.admin@BATestlabor.onmicrosoft.com	GetSuperUser	Passed	<NULL>
+2026-12-10T19:11:12	breakglass1@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-10T19:11:13	breakglass1@BATestlabor.onmicrosoft.com	GetRoleBasedAdministrator -version <NULL> -role <NULL>	Passed	<NULL>
+2026-12-10T19:11:13	breakglass1@BATestlabor.onmicrosoft.com	GetSuperUserFeatureState	Passed	Enabled
+2026-12-10T19:11:14	breakglass1@BATestlabor.onmicrosoft.com	GetSuperUser	Passed	<NULL>
+2026-12-10T19:11:14	breakglass1@BATestlabor.onmicrosoft.com	GetAuditLog -fromTime 10/11/2026 22:00:00 -toTime 11/11/2026 23:00:00	Passed	Microsoft.RightsManagementServices.Online.Admin.AuditLog
+2026-12-10T19:11:14	breakglass1@BATestlabor.onmicrosoft.com	GetSuperUserGroup	Passed	SG-RMS-SuperUser@BATestlabor.onmicrosoft.com
+2026-12-11T17:29:19	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T17:29:23	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T17:29:26	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T17:29:52	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T17:29:56	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T17:29:59	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T17:31:05	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T17:31:09	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T17:31:12	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T17:49:10	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T17:49:13	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T17:49:16	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T18:09:33	ga.admin@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-11T18:09:43	ga.admin@BATestlabor.onmicrosoft.com	AddSuperUser -id ga.admin@BATestlabor.onmicrosoft.com -type <NULL>	Passed	True
+2026-12-11T18:09:51	ga.admin@BATestlabor.onmicrosoft.com	GetSuperUser	Passed	ga.admin@BATestlabor.onmicrosoft.com
 2026-12-11T18:29:52	EXO.<MANDANTEN-ID>@aadrm.com	GetAllTemplates	Passed	Begin TemplateProperties
 TemplateID = <ID-0028>
 Status = Published
@@ -6397,9 +6397,9 @@ AbacEnabled: False
 InformationProtectionAttributeRequired: False
 End TemplateProperties
 
-2026-12-11T19:23:09	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T19:23:12	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T19:23:16	<EXTERNES-KONTO>	Connect	Error	Unauthorized
-2026-12-11T22:23:48	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-11T22:23:55	<EXTERNES-KONTO>	RemoveSuperUser -id <EXTERNES-KONTO>	Passed	True
-2026-12-11T22:24:00	<EXTERNES-KONTO>	GetSuperUser	Passed	<NULL>
+2026-12-11T19:23:09	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T19:23:12	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T19:23:16	ga.admin@BATestlabor.onmicrosoft.com	Connect	Error	Unauthorized
+2026-12-11T22:23:48	breakglass1@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-11T22:23:55	breakglass1@BATestlabor.onmicrosoft.com	RemoveSuperUser -id ga.admin@BATestlabor.onmicrosoft.com	Passed	True
+2026-12-11T22:24:00	breakglass1@BATestlabor.onmicrosoft.com	GetSuperUser	Passed	<NULL>

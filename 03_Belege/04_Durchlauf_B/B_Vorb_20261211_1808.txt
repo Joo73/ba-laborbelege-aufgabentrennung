@@ -31,8 +31,8 @@ LabelDate       : 12/11/2026 6:08:11 PM
 IsRMSProtected  : True
 RMSTemplateId   : <ID-0006>
 RMSTemplateName : Lab Highly Confidential
-RMSOwner        : <EXTERNES-KONTO>
-IssuedTo        : <EXTERNES-KONTO>
+RMSOwner        : data.owner@BATestlabor.onmicrosoft.com
+IssuedTo        : data.owner@BATestlabor.onmicrosoft.com
 ContentId       : <ID-0007>
 
 
@@ -51,8 +51,8 @@ LabelDate       : 12/11/2026 6:08:12 PM
 IsRMSProtected  : True
 RMSTemplateId   : <ID-0006>
 RMSTemplateName : Lab Highly Confidential
-RMSOwner        : <EXTERNES-KONTO>
-IssuedTo        : <EXTERNES-KONTO>
+RMSOwner        : data.owner@BATestlabor.onmicrosoft.com
+IssuedTo        : data.owner@BATestlabor.onmicrosoft.com
 ContentId       : <ID-0007>
 
 

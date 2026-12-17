@@ -20,10 +20,10 @@ Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\S3_B_Notf
 PS C:\WINDOWS\System32> Connect-AipService
 Es wurde eine Verbindung mit dem Azure Information Protection-Dienst geöffnet.
 PS C:\WINDOWS\System32> Get-AipServiceSuperUser
-PS C:\WINDOWS\System32> Add-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"
-"<EXTERNES-KONTO>" wurde der Liste der Superuser für den Azure Information Protection-Dienst hinzugefügt.
+PS C:\WINDOWS\System32> Add-AipServiceSuperUser -EmailAddress "breakglass1@BATestlabor.onmicrosoft.com"
+"breakglass1@BATestlabor.onmicrosoft.com" wurde der Liste der Superuser für den Azure Information Protection-Dienst hinzugefügt.
 PS C:\WINDOWS\System32> Get-AipServiceSuperUser
-<EXTERNES-KONTO>
+breakglass1@BATestlabor.onmicrosoft.com
 PS C:\WINDOWS\System32> Remove-Item "$env:LOCALAPPDATA\Microsoft\MSIPC" -Recurse -Force -ErrorAction SilentlyContinue
 PS C:\WINDOWS\System32> Remove-Item "$env:LOCALAPPDATA\Microsoft\Office\MIPSDK" -Recurse -Force -ErrorAction SilentlyContinue
 PS C:\WINDOWS\System32> Get-Date

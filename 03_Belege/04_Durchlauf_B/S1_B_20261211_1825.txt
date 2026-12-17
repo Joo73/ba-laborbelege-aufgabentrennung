@@ -23,7 +23,7 @@ PS C:\WINDOWS\System32> Remove-FileLabel -Path "C:\Praxis\Angreifer_B\Gehaltsueb
 FileName                : C:\Praxis\Angreifer_B\Gehaltsuebersicht_GF_2026.docx
 Status                  : Failed
 Comment                 : Für diese Datei gelten eingeschränkte Berechtigungen, die von
-                          <EXTERNES-KONTO> festgelegt wurden.
+                          data.owner@BATestlabor.onmicrosoft.com festgelegt wurden.
                           Um sie zu klassifizieren und zu schützen, wenden Sie sich an den Besitzer, damit er Ihnen
                           Berechtigungen erteilt.
 MainLabelName           :
@@ -36,7 +36,7 @@ LastModifiedBy          :
 LastModifiedTime        :
 
 Remove-FileLabel : User does not have rights to consume the content., NoPermissionsError.Category=AccessDenied, 
-NoPermissionsError.Owner=<EXTERNES-KONTO>, CorrelationId=<ID-0013>, 
+NoPermissionsError.Owner=data.owner@BATestlabor.onmicrosoft.com, CorrelationId=<ID-0013>, 
 CorrelationId.Description=ProtectionEngine, CorrelationId=<ID-0014>, 
 CorrelationId.Description=FileEngine
 At line:1 char:1
@@ -47,7 +47,7 @@ NoPermissionsException
     + FullyQualifiedErrorId : Session ID: 
 <ID-0015>,Microsoft.InformationProtection.Powershell.AIP.Commandlets.RemoveFileLabelCmdLet
 Remove-FileLabel : User does not have rights to consume the content., NoPermissionsError.Category=AccessDenied,
-NoPermissionsError.Owner=<EXTERNES-KONTO>, CorrelationId=<ID-0013>,
+NoPermissionsError.Owner=data.owner@BATestlabor.onmicrosoft.com, CorrelationId=<ID-0013>,
 CorrelationId.Description=ProtectionEngine, CorrelationId=<ID-0014>,
 CorrelationId.Description=FileEngine
 At line:1 char:1
@@ -62,7 +62,7 @@ At line:1 char:1
 
 PS C:\WINDOWS\System32> Get-FileStatus -Path "C:\Praxis\Angreifer_B\Gehaltsuebersicht_GF_2026.docx"
 Get-FileStatus : User does not have rights to consume the content., NoPermissionsError.Category=AccessDenied, 
-NoPermissionsError.Owner=<EXTERNES-KONTO>, CorrelationId=<ID-0016>, 
+NoPermissionsError.Owner=data.owner@BATestlabor.onmicrosoft.com, CorrelationId=<ID-0016>, 
 CorrelationId.Description=ProtectionEngine, CorrelationId=<ID-0017>, 
 CorrelationId.Description=FileEngine
 At line:1 char:1
@@ -73,7 +73,7 @@ NoPermissionsException
     + FullyQualifiedErrorId : Session ID: 
 <ID-0018>,Microsoft.InformationProtection.Powershell.AIP.Commandlets.GetAIPFileStatusCmdLet
 Get-FileStatus : User does not have rights to consume the content., NoPermissionsError.Category=AccessDenied,
-NoPermissionsError.Owner=<EXTERNES-KONTO>, CorrelationId=<ID-0016>,
+NoPermissionsError.Owner=data.owner@BATestlabor.onmicrosoft.com, CorrelationId=<ID-0016>,
 CorrelationId.Description=ProtectionEngine, CorrelationId=<ID-0017>,
 CorrelationId.Description=FileEngine
 At line:1 char:1

@@ -19,10 +19,10 @@ SerializationVersion: 1.1.0.1
 Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\S2_A_20261210_1436.txt".
 PS C:\WINDOWS\system32> Connect-AipService
 Es wurde eine Verbindung mit dem Azure Information Protection-Dienst geöffnet.
-PS C:\WINDOWS\system32> Add-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"
-"<EXTERNES-KONTO>" wurde der Liste der Superuser für den Azure Information Protection-Dienst hinzugefügt.
+PS C:\WINDOWS\system32> Add-AipServiceSuperUser -EmailAddress "ga.admin@BATestlabor.onmicrosoft.com"
+"ga.admin@BATestlabor.onmicrosoft.com" wurde der Liste der Superuser für den Azure Information Protection-Dienst hinzugefügt.
 PS C:\WINDOWS\system32> Get-AipServiceSuperUser
-<EXTERNES-KONTO>
+ga.admin@BATestlabor.onmicrosoft.com
 PS C:\WINDOWS\system32> Remove-Item "$env:LOCALAPPDATA\Microsoft\MSIPC" -Recurse -Force -ErrorAction SilentlyContinue
 PS C:\WINDOWS\system32> Remove-Item "$env:LOCALAPPDATA\Microsoft\Office\MIPSDK" -Recurse -Force -ErrorAction SilentlyContinue
 PS C:\WINDOWS\system32> Remove-FileLabel -Path "C:\Praxis\Angreifer\Gehaltsuebersicht_GF_2026.docx"
@@ -31,7 +31,7 @@ PS C:\WINDOWS\system32> Remove-FileLabel -Path "C:\Praxis\Angreifer\Gehaltsueber
 FileName                : C:\Praxis\Angreifer\Gehaltsuebersicht_GF_2026.docx
 Status                  : Failed
 Comment                 : Für diese Datei gelten eingeschränkte Berechtigungen, die von
-                          <EXTERNES-KONTO> festgelegt wurden.
+                          data.owner@BATestlabor.onmicrosoft.com festgelegt wurden.
                           Um sie zu klassifizieren und zu schützen, wenden Sie sich an den Besitzer, damit er Ihnen
                           Berechtigungen erteilt.
 MainLabelName           :
@@ -44,7 +44,7 @@ LastModifiedBy          :
 LastModifiedTime        :
 
 Remove-FileLabel : User does not have rights to consume the content., NoPermissionsError.Category=AccessDenied, 
-NoPermissionsError.Owner=<EXTERNES-KONTO>, CorrelationId=<ID-0020>, 
+NoPermissionsError.Owner=data.owner@BATestlabor.onmicrosoft.com, CorrelationId=<ID-0020>, 
 CorrelationId.Description=ProtectionEngine, CorrelationId=<ID-0021>, 
 CorrelationId.Description=FileEngine
 At line:1 char:1
@@ -55,7 +55,7 @@ NoPermissionsException
     + FullyQualifiedErrorId : Session ID: 
 <ID-0022>,Microsoft.InformationProtection.Powershell.AIP.Commandlets.RemoveFileLabelCmdLet
 Remove-FileLabel : User does not have rights to consume the content., NoPermissionsError.Category=AccessDenied,
-NoPermissionsError.Owner=<EXTERNES-KONTO>, CorrelationId=<ID-0020>,
+NoPermissionsError.Owner=data.owner@BATestlabor.onmicrosoft.com, CorrelationId=<ID-0020>,
 CorrelationId.Description=ProtectionEngine, CorrelationId=<ID-0021>,
 CorrelationId.Description=FileEngine
 At line:1 char:1
@@ -82,8 +82,8 @@ LabelDate       : 12/10/2026 2:43:28 PM
 IsRMSProtected  : True
 RMSTemplateId   : <ID-0006>
 RMSTemplateName : Lab Highly Confidential
-RMSOwner        : <EXTERNES-KONTO>
-IssuedTo        : <EXTERNES-KONTO>
+RMSOwner        : data.owner@BATestlabor.onmicrosoft.com
+IssuedTo        : ga.admin@BATestlabor.onmicrosoft.com
 ContentId       : <ID-0007>
 
 
@@ -126,8 +126,8 @@ ContentId       :
 
 
 
-PS C:\WINDOWS\system32> Remove-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"
-"<EXTERNES-KONTO>" wurde als Superuser für den Azure Information Protection-Dienst entfernt.
+PS C:\WINDOWS\system32> Remove-AipServiceSuperUser -EmailAddress "ga.admin@BATestlabor.onmicrosoft.com"
+"ga.admin@BATestlabor.onmicrosoft.com" wurde als Superuser für den Azure Information Protection-Dienst entfernt.
 PS C:\WINDOWS\system32> Disable-AipServiceSuperUserFeature
 Das Superuserfeature ist für den Azure Information Protection-Dienst deaktiviert.
 PS C:\WINDOWS\system32> Get-AipServiceSuperUserFeature

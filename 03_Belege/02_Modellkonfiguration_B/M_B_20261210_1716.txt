@@ -19,14 +19,14 @@ SerializationVersion: 1.1.0.1
 Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\M_B_20261210_1716.txt".
 PS C:\WINDOWS\system32> Connect-AipService
 Es wurde eine Verbindung mit dem Azure Information Protection-Dienst geöffnet.
-PS C:\WINDOWS\system32> Set-AipServiceSuperUserGroup -GroupEmailAddress "<EXTERNES-KONTO>"
-"<EXTERNES-KONTO>" wurde als Superusergruppe für den Azure Information Protection-Dienst festgelegt.
+PS C:\WINDOWS\system32> Set-AipServiceSuperUserGroup -GroupEmailAddress "SG-RMS-SuperUser@BATestlabor.onmicrosoft.com"
+"SG-RMS-SuperUser@BATestlabor.onmicrosoft.com" wurde als Superusergruppe für den Azure Information Protection-Dienst festgelegt.
 PS C:\WINDOWS\system32> Enable-AipServiceSuperUserFeature
 Das Superuserfeature ist für den Azure Information Protection-Dienst aktiviert.
 PS C:\WINDOWS\system32> Get-AipServiceSuperUserFeature
 Enabled
 PS C:\WINDOWS\system32> Get-AipServiceSuperUserGroup
-<EXTERNES-KONTO>
+SG-RMS-SuperUser@BATestlabor.onmicrosoft.com
 PS C:\WINDOWS\system32> Get-AipServiceSuperUser
 PS C:\WINDOWS\system32> Stop-Transcript
 **********************

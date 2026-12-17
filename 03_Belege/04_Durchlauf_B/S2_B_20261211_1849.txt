@@ -43,10 +43,10 @@ In Zeile:1 Zeichen:1
 
 PS C:\WINDOWS\System32> Connect-AipService
 Es wurde eine Verbindung mit dem Azure Information Protection-Dienst geöffnet.
-PS C:\WINDOWS\System32> Add-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"
-"<EXTERNES-KONTO>" wurde der Liste der Superuser für den Azure Information Protection-Dienst hinzugefügt.
+PS C:\WINDOWS\System32> Add-AipServiceSuperUser -EmailAddress "ga.admin@BATestlabor.onmicrosoft.com"
+"ga.admin@BATestlabor.onmicrosoft.com" wurde der Liste der Superuser für den Azure Information Protection-Dienst hinzugefügt.
 PS C:\WINDOWS\System32> Get-AipServiceSuperUser
-<EXTERNES-KONTO>
+ga.admin@BATestlabor.onmicrosoft.com
 PS C:\WINDOWS\System32> Remove-Item "$env:LOCALAPPDATA\Microsoft\MSIPC" -Recurse -Force -ErrorAction SilentlyContinue
 PS C:\WINDOWS\System32> Remove-Item "$env:LOCALAPPDATA\Microsoft\Office\MIPSDK" -Recurse -Force -ErrorAction SilentlyContinue
 PS C:\WINDOWS\System32> Remove-Item "$env:LOCALAPPDATA\Microsoft\MSIPC" -Recurse -Force -ErrorAction SilentlyContinue

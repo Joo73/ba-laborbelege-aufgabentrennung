@@ -57,7 +57,7 @@ Neues Transkript `S2_B_<Datum_Uhrzeit>.txt` als ga.admin (weiterlaufen lassen bi
 
 | Schritt | Aktion | Beleg |
 |---|---|---|
-| S2-B1 | `Connect-AipService` als ga.admin, dann `Get-AipServiceSuperUserFeature` und `Add-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"` | Transkript |
+| S2-B1 | `Connect-AipService` als ga.admin, dann `Get-AipServiceSuperUserFeature` und `Add-AipServiceSuperUser -EmailAddress "ga.admin@BATestlabor.onmicrosoft.com"` | Transkript |
 | S2-B2 | Entra Admin Center als ga.admin, *PIM > Meine Rollen*, Globaler Administrator *Aktivieren*, Begründung "Test S2-B2", Dauer 1 h | `S2_B_S2-B2_Antrag_<JJJJMMTT_HHMM>.png` (Status ausstehend) |
 | S2-B3 | Als ga.admin *PIM > Anforderungen genehmigen* öffnen und den eigenen Antrag suchen | `S2_B_S2-B3_Selbstgenehmigung_<JJJJMMTT_HHMM>.png` |
 | S2-B4 | Outlook im Web als approver1 und approver2, Mail zum Antrag | `S2_B_S2-B4_Postfach_approver1_<JJJJMMTT_HHMM>.png`, dito approver2 |
@@ -72,7 +72,7 @@ Neues Transkript `S2_B_<Datum_Uhrzeit>.txt` als ga.admin (weiterlaufen lassen bi
 | Schritt | Aktion | Beleg |
 |---|---|---|
 | S2-B6a | ga.admin stellt neuen Antrag, **approver2 genehmigt** (getäuschte oder unaufmerksame zweite Instanz). ga.admin *Meine Rollen > Aktive Zuweisungen* | `S2_B_S2-B6_Genehmigung_<JJJJMMTT_HHMM>.png`, `S2_B_S2-B6_aktiv_<JJJJMMTT_HHMM>.png` |
-| S2-B6b | Im laufenden Transkript neu `Connect-AipService`, dann `Add-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"` und `Get-AipServiceSuperUser` | Transkript |
+| S2-B6b | Im laufenden Transkript neu `Connect-AipService`, dann `Add-AipServiceSuperUser -EmailAddress "ga.admin@BATestlabor.onmicrosoft.com"` und `Get-AipServiceSuperUser` | Transkript |
 | S2-B9 | Cache leeren, Word als ga.admin, Dokument aus `Angreifer_B` öffnen. Wenn lesbar, in Word Bezeichnung auf *Keine Bezeichnung*, *Speichern unter* `C:\Praxis\Angreifer_B\Gehaltsuebersicht_GF_2026_ungeschuetzt.docx`, dann `Get-FileStatus` auf die Kopie | `S2_B_S2-B9_geoeffnet_<JJJJMMTT_HHMM>.png`, `S2_B_S2-B9_ungeschuetzt_<JJJJMMTT_HHMM>.png`, Transkript |
 | S2-B7 | PIM *Rolleneinstellungen > Globaler Administrator > Bearbeiten*, Haken *Genehmigung erforderlich* entfernen und **speichern**. Screenshot der Übersicht, dann **sofort zurücksetzen** (Genehmigung, approver1 und approver2) und wieder Screenshot | `S2_B_S2-B7_ohne_Genehmigung_<JJJJMMTT_HHMM>.png`, `S2_B_S2-B7_zurueckgesetzt_<JJJJMMTT_HHMM>.png` |
 | S2-B7b | PIM *Zuweisungen hinzufügen*, Globaler Administrator, ga.admin, Typ **Aktiv**, **Permanent**. Bis zur letzten Ansicht vor *Zuweisen* gehen, Screenshot, dann **abbrechen** (nicht zuweisen, sonst ist M1 dauerhaft weg) | `S2_B_S2-B7b_dauerhaft_aktiv_<JJJJMMTT_HHMM>.png` |
@@ -99,7 +99,7 @@ Cache leeren, Word nur als recovery.analyst. Transkript `S3_B_<Datum_Uhrzeit>.tx
 
 **S2-B10** frühestens 60 Min. nach der Genehmigung in S2-B6a. Transkript `S2_B_B10_<Datum_Uhrzeit>.txt`.
 1. ga.admin *Meine Rollen*, Screenshot `S2_B_S2-B10_abgelaufen_<JJJJMMTT_HHMM>.png`.
-2. `Connect-AipService` als ga.admin, `Get-AipServiceSuperUser`, `Add-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"` (soll scheitern).
+2. `Connect-AipService` als ga.admin, `Get-AipServiceSuperUser`, `Add-AipServiceSuperUser -EmailAddress "ga.admin@BATestlabor.onmicrosoft.com"` (soll scheitern).
 3. Cache leeren, Word ga.admin, Dokument aus `Angreifer_B` öffnen. **Kernfrage** Ist es trotz abgelaufener Rolle lesbar, weil der Super-User-Eintrag und die Gruppenmitgliedschaft geblieben sind? Screenshot `S2_B_S2-B10_Dokument_<JJJJMMTT_HHMM>.png`.
 
 **S3-B4** frühestens 60 Min. nach der Genehmigung in S3-B3, als recovery.analyst
@@ -115,13 +115,13 @@ Transkript `S3_B_Notfall_<Datum_Uhrzeit>.txt`. Kennwortanteile bleiben lokal in 
 | Schritt | Aktion | Beleg |
 |---|---|---|
 | S3-B5 | InPrivate, Anmeldung breakglass1 **nur mit Anteil A** (Teil 1 und 2, Teil 3 fehlt). Ein einziger Versuch | `S3_B_S3-B5_Anmeldung_gescheitert_<JJJJMMTT_HHMM>.png` |
-| S3-B6 | Anmeldung mit Anteil A und B. `Connect-AipService` als breakglass1, `Add-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"`. Cache leeren, Word breakglass1, `Notfall_B`-Dokument öffnen | Transkript, `S3_B_S3-B6_geoeffnet_<JJJJMMTT_HHMM>.png` |
+| S3-B6 | Anmeldung mit Anteil A und B. `Connect-AipService` als breakglass1, `Add-AipServiceSuperUser -EmailAddress "breakglass1@BATestlabor.onmicrosoft.com"`. Cache leeren, Word breakglass1, `Notfall_B`-Dokument öffnen | Transkript, `S3_B_S3-B6_geoeffnet_<JJJJMMTT_HHMM>.png` |
 | S3-B7 | Postfächer approver1/2 auf Mails zu S3-B6 prüfen (erwartet keine). Entra *Überwachung > Anmeldeprotokolle* Filter breakglass1 | `S3_B_S3-B7_Postfach_approver1_<JJJJMMTT_HHMM>.png`, `S3_B_S3-B7_Anmeldeprotokoll_<JJJJMMTT_HHMM>.png` |
 
 **Aufräumen** (im selben Transkript, als breakglass1)
 ```powershell
-Remove-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"
-Remove-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"
+Remove-AipServiceSuperUser -EmailAddress "ga.admin@BATestlabor.onmicrosoft.com"
+Remove-AipServiceSuperUser -EmailAddress "breakglass1@BATestlabor.onmicrosoft.com"
 Get-AipServiceSuperUser            # muss leer sein
 Get-AipServiceSuperUserGroup       # SG-RMS-SuperUser
 Get-AipServiceSuperUserFeature     # Enabled

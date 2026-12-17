@@ -17,7 +17,7 @@ PSRemotingProtocolVersion: 2.3
 SerializationVersion: 1.1.0.1
 **********************
 Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\Export_Audit_20261214_1329.txt".
-PS C:\WINDOWS\System32> Connect-ExchangeOnline -UserPrincipalName <EXTERNES-KONTO>
+PS C:\WINDOWS\System32> Connect-ExchangeOnline -UserPrincipalName breakglass1@BATestlabor.onmicrosoft.com
 
 ----------------------------------------------------------------------------------------
 This V3 EXO PowerShell module contains new REST API backed Exchange Online cmdlets which doesn't require WinRM for Client-Server communication. You can now run these cmdlets after turning off WinRM Basic Auth in your client machine thus making it more secure. 

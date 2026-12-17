@@ -23,11 +23,11 @@ PS C:\WINDOWS\system32> Get-AipServiceRoleBasedAdministrator
 PS C:\WINDOWS\system32> Get-AipServiceSuperUserFeature
 Enabled
 PS C:\WINDOWS\system32> Get-AipServiceSuperUserGroup
-<EXTERNES-KONTO>
+SG-RMS-SuperUser@BATestlabor.onmicrosoft.com
 PS C:\WINDOWS\system32> Get-AipServiceSuperUser
 PS C:\WINDOWS\system32> Get-AipServiceAdminLog -Path "C:\Praxis\Logs\AipAdminLog_Test_20261210.log" -FromTime 12/10/2026 -ToTime 12/11/2026
 Das Azure Information Protection-Verwaltungsprotokoll wurde erstellt und befindet sich im Ordner "C:\Praxis\Logs\AipAdminLog_Test_20261210.log".
-PS C:\WINDOWS\system32> Connect-ExchangeOnline -UserPrincipalName <EXTERNES-KONTO>
+PS C:\WINDOWS\system32> Connect-ExchangeOnline -UserPrincipalName breakglass1@BATestlabor.onmicrosoft.com
 PS C:\WINDOWS\system32> TerminatingError(Get-ConnectionContext): "Methode nicht gefunden: "Microsoft.Identity.Client.PublicClientApplicationBuilder Microsoft.Identity.Client.Broker.BrokerExtension.WithBroker(Microsoft.Identity.Client.PublicClientApplicationBuilder, Microsoft.Identity.Client.BrokerOptions)"."
 PS C:\WINDOWS\system32> TerminatingError(): "Methode nicht gefunden: "Microsoft.Identity.Client.PublicClientApplicationBuilder Microsoft.Identity.Client.Broker.BrokerExtension.WithBroker(Microsoft.Identity.Client.PublicClientApplicationBuilder, Microsoft.Identity.Client.BrokerOptions)"."
 >> TerminatingError(): "Methode nicht gefunden: "Microsoft.Identity.Client.PublicClientApplicationBuilder Microsoft.Identity.Client.Broker.BrokerExtension.WithBroker(Microsoft.Identity.Client.PublicClientApplicationBuilder, Microsoft.Identity.Client.BrokerOptions)"."

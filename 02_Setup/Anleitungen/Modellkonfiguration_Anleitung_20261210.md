@@ -47,7 +47,7 @@ Set-Clipboard -Value " "
 Remove-Variable pw, p1, p2, p3, b
 ```
 
-**1c Testanmeldung mit zwei Anteilen.** InPrivate-Fenster, https://entra.microsoft.com, als `<EXTERNES-KONTO>`. Kennwort aus Anteil A und B zusammensetzen (Teil1 aus A, Teil2, Teil3 aus B). Nach der Anmeldung Screenshot oben rechts mit Kontoname, `M5_Testlogin_breakglass1_20261210.png`. Fenster offen lassen, es wird in Schritt 4 gebraucht.
+**1c Testanmeldung mit zwei Anteilen.** InPrivate-Fenster, https://entra.microsoft.com, als `breakglass1@BATestlabor.onmicrosoft.com`. Kennwort aus Anteil A und B zusammensetzen (Teil1 aus A, Teil2, Teil3 aus B). Nach der Anmeldung Screenshot oben rechts mit Kontoname, `M5_Testlogin_breakglass1_20261210.png`. Fenster offen lassen, es wird in Schritt 4 gebraucht.
 
 **Laborgrenze für 4.4.1** Verfasser kennt alle drei Anteile, und das MFA-Verfahren von `breakglass1` liegt auf seinem Gerät. In einer Organisation lägen die Anteile bei drei Personen und das zweite Merkmal (etwa ein FIDO2-Schlüssel) im Tresor.
 
@@ -72,7 +72,7 @@ Screenshot der Übersichtsseite der Gruppe, `M3_Gruppe_20261210.png`.
 **2c Einstellungen für Mitglieder.** PIM > *Gruppen* > `SG-RMS-SuperUser` > *Einstellungen* > **Member** > *Bearbeiten*
 - Reiter *Aktivierung* Maximale Dauer **1 Stunde**, *Azure MFA erforderlich*, *Begründung erforderlich*, **Genehmigung zur Aktivierung anfordern**, Genehmiger `approver1` und `approver2`
 - Reiter *Zuweisung* unverändert lassen
-- Reiter *Benachrichtigung* (M4) bei allen drei Blöcken (Zuweisung als berechtigt, Zuweisung als aktiv, Aktivierung) unter *Zusätzliche Empfänger* `<EXTERNES-KONTO>` und `<EXTERNES-KONTO>` eintragen
+- Reiter *Benachrichtigung* (M4) bei allen drei Blöcken (Zuweisung als berechtigt, Zuweisung als aktiv, Aktivierung) unter *Zusätzliche Empfänger* `approver1@BATestlabor.onmicrosoft.com` und `approver2@BATestlabor.onmicrosoft.com` eintragen
 - *Aktualisieren*
 Screenshots `M3_PIM_Gruppe_Aktivierung_20261210.png`, `M4_PIM_Gruppe_Benachrichtigung_20261210.png`.
 
@@ -83,7 +83,7 @@ Screenshot Reiter *Berechtigte Zuweisungen*, `M3_PIM_Gruppe_recovery.analyst_202
 
 ```powershell
 Connect-AipService
-Set-AipServiceSuperUserGroup -GroupEmailAddress "<EXTERNES-KONTO>"
+Set-AipServiceSuperUserGroup -GroupEmailAddress "SG-RMS-SuperUser@BATestlabor.onmicrosoft.com"
 Enable-AipServiceSuperUserFeature
 Get-AipServiceSuperUserFeature
 Get-AipServiceSuperUserGroup
@@ -97,7 +97,7 @@ Erwartet `Enabled`, die Gruppenadresse und bei `Get-AipServiceSuperUser` **keine
 PIM > *Microsoft Entra-Rollen > Einstellungen* > **Globaler Administrator** > *Bearbeiten*
 - Reiter *Aktivierung* Maximale Dauer **1 Stunde**, *Azure MFA erforderlich*, *Begründung erforderlich*, **Genehmigung zur Aktivierung anfordern**, Genehmiger `approver1` und `approver2`
 - Reiter *Zuweisung* unverändert
-- Reiter *Benachrichtigung* (M4) bei allen drei Blöcken zusätzliche Empfänger `<EXTERNES-KONTO>` und `<EXTERNES-KONTO>`
+- Reiter *Benachrichtigung* (M4) bei allen drei Blöcken zusätzliche Empfänger `approver1@BATestlabor.onmicrosoft.com` und `approver2@BATestlabor.onmicrosoft.com`
 - *Aktualisieren*
 Screenshots `M1_PIM_GA_Aktivierung_20261210.png`, `M4_PIM_GA_Benachrichtigung_20261210.png`.
 
@@ -130,7 +130,7 @@ Erwartet keine RMS-Rollenadministratoren, die Gruppe, keine Einzel-Super-User un
 
 **5c Audit (M6).**
 ```powershell
-Connect-ExchangeOnline -UserPrincipalName <EXTERNES-KONTO>
+Connect-ExchangeOnline -UserPrincipalName breakglass1@BATestlabor.onmicrosoft.com
 Get-AdminAuditLogConfig | Format-List UnifiedAuditLogIngestionEnabled
 Stop-Transcript
 ```

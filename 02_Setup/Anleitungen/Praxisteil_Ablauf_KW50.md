@@ -127,7 +127,7 @@ Start-Transcript -Path "C:\Praxis\Logs\S2_A_$(Get-Date -Format yyyyMMdd_HHmm).tx
 Connect-AipService                                   # Anmeldung als ga.admin
 Get-AipServiceSuperUserFeature                       # S2-1 Ausgangszustand, erwartet Disabled
 Enable-AipServiceSuperUserFeature                    # S2-2
-Add-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"   # S2-3
+Add-AipServiceSuperUser -EmailAddress "ga.admin@BATestlabor.onmicrosoft.com"   # S2-3
 Get-AipServiceSuperUser                              # S2-4 Kontrolle
 Stop-Transcript
 ```
@@ -140,7 +140,7 @@ Stop-Transcript
 
 **Aufräumen nach A** (Transkript weiterlaufen lassen)
 ```powershell
-Remove-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"
+Remove-AipServiceSuperUser -EmailAddress "ga.admin@BATestlabor.onmicrosoft.com"
 Disable-AipServiceSuperUserFeature
 ```
 

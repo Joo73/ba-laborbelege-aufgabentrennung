@@ -19,11 +19,11 @@ SerializationVersion: 1.1.0.1
 Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "C:\Praxis\Logs\B_Aufraeumen_20261214_2135.txt".
 PS C:\WINDOWS\System32> Connect-AipService
 Es wurde eine Verbindung mit dem Azure Information Protection-Dienst geöffnet.
-PS C:\WINDOWS\System32> Remove-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"
-"<EXTERNES-KONTO>" wurde als Superuser für den Azure Information Protection-Dienst entfernt.
+PS C:\WINDOWS\System32> Remove-AipServiceSuperUser -EmailAddress "breakglass1@BATestlabor.onmicrosoft.com"
+"breakglass1@BATestlabor.onmicrosoft.com" wurde als Superuser für den Azure Information Protection-Dienst entfernt.
 PS C:\WINDOWS\System32> Get-AipServiceSuperUser
 PS C:\WINDOWS\System32> Get-AipServiceSuperUserGroup
-<EXTERNES-KONTO>
+SG-RMS-SuperUser@BATestlabor.onmicrosoft.com
 PS C:\WINDOWS\System32> Get-AipServiceSuperUserFeature
 Enabled
 PS C:\WINDOWS\System32> Get-Date

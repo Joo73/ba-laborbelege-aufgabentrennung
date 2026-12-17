@@ -1,14 +1,14 @@
-2026-12-14T12:17:17	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-14T12:28:03	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-14T12:28:04	<EXTERNES-KONTO>	GetAuditLog -fromTime 12/06/2026 23:00:00 -toTime 12/13/2026 23:00:00	Passed	Microsoft.RightsManagementServices.Online.Admin.AuditLog
-2026-12-14T12:36:11	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-14T12:36:12	<EXTERNES-KONTO>	GetUsageLogStorageSasKey	Passed	<NULL>
-2026-12-14T19:41:12	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-14T19:41:13	<EXTERNES-KONTO>	GetSuperUser	Passed	<NULL>
-2026-12-14T19:41:14	<EXTERNES-KONTO>	GetSuperUser	Passed	<EXTERNES-KONTO>
-2026-12-14T19:41:14	<EXTERNES-KONTO>	AddSuperUser -id <EXTERNES-KONTO> -type <NULL>	Passed	True
-2026-12-14T20:36:06	<EXTERNES-KONTO>	Connect	Passed	True
-2026-12-14T20:36:07	<EXTERNES-KONTO>	RemoveSuperUser -id <EXTERNES-KONTO>	Passed	True
-2026-12-14T20:36:08	<EXTERNES-KONTO>	GetSuperUserGroup	Passed	<EXTERNES-KONTO>
-2026-12-14T20:36:08	<EXTERNES-KONTO>	GetSuperUser	Passed	<NULL>
-2026-12-14T20:36:09	<EXTERNES-KONTO>	GetSuperUserFeatureState	Passed	Enabled
+2026-12-14T12:17:17	breakglass1@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-14T12:28:03	breakglass1@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-14T12:28:04	breakglass1@BATestlabor.onmicrosoft.com	GetAuditLog -fromTime 12/06/2026 23:00:00 -toTime 12/13/2026 23:00:00	Passed	Microsoft.RightsManagementServices.Online.Admin.AuditLog
+2026-12-14T12:36:11	breakglass1@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-14T12:36:12	breakglass1@BATestlabor.onmicrosoft.com	GetUsageLogStorageSasKey	Passed	<NULL>
+2026-12-14T19:41:12	breakglass1@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-14T19:41:13	breakglass1@BATestlabor.onmicrosoft.com	GetSuperUser	Passed	<NULL>
+2026-12-14T19:41:14	breakglass1@BATestlabor.onmicrosoft.com	GetSuperUser	Passed	breakglass1@BATestlabor.onmicrosoft.com
+2026-12-14T19:41:14	breakglass1@BATestlabor.onmicrosoft.com	AddSuperUser -id breakglass1@BATestlabor.onmicrosoft.com -type <NULL>	Passed	True
+2026-12-14T20:36:06	breakglass1@BATestlabor.onmicrosoft.com	Connect	Passed	True
+2026-12-14T20:36:07	breakglass1@BATestlabor.onmicrosoft.com	RemoveSuperUser -id breakglass1@BATestlabor.onmicrosoft.com	Passed	True
+2026-12-14T20:36:08	breakglass1@BATestlabor.onmicrosoft.com	GetSuperUserGroup	Passed	SG-RMS-SuperUser@BATestlabor.onmicrosoft.com
+2026-12-14T20:36:08	breakglass1@BATestlabor.onmicrosoft.com	GetSuperUser	Passed	<NULL>
+2026-12-14T20:36:09	breakglass1@BATestlabor.onmicrosoft.com	GetSuperUserFeatureState	Passed	Enabled

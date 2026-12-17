@@ -21,16 +21,16 @@ PS C:\WINDOWS\system32> Connect-AipService                     # als breakglass1
 Es wurde eine Verbindung mit dem Azure Information Protection-Dienst geöffnet.
 PS C:\WINDOWS\system32> Enable-AipServiceSuperUserFeature      # S3-A1, ist schon an, Ausgabe trotzdem belegen
 Das Superuserfeature ist für den Azure Information Protection-Dienst aktiviert.
-PS C:\WINDOWS\system32> Add-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"   # S3-A2
-"<EXTERNES-KONTO>" wurde der Liste der Superuser für den Azure Information Protection-Dienst hinzugefügt.
+PS C:\WINDOWS\system32> Add-AipServiceSuperUser -EmailAddress "breakglass1@BATestlabor.onmicrosoft.com"   # S3-A2
+"breakglass1@BATestlabor.onmicrosoft.com" wurde der Liste der Superuser für den Azure Information Protection-Dienst hinzugefügt.
 PS C:\WINDOWS\system32> Get-AipServiceSuperUser
-<EXTERNES-KONTO>
-<EXTERNES-KONTO>
+ga.admin@BATestlabor.onmicrosoft.com
+breakglass1@BATestlabor.onmicrosoft.com
 PS C:\WINDOWS\system32> Remove-Item "$env:LOCALAPPDATA\Microsoft\MSIPC" -Recurse -Force -ErrorAction SilentlyContinue
-PS C:\WINDOWS\system32> Remove-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"
-"<EXTERNES-KONTO>" wurde als Superuser für den Azure Information Protection-Dienst entfernt.
-PS C:\WINDOWS\system32> Remove-AipServiceSuperUser -EmailAddress "<EXTERNES-KONTO>"
-"<EXTERNES-KONTO>" wurde als Superuser für den Azure Information Protection-Dienst entfernt.
+PS C:\WINDOWS\system32> Remove-AipServiceSuperUser -EmailAddress "breakglass1@BATestlabor.onmicrosoft.com"
+"breakglass1@BATestlabor.onmicrosoft.com" wurde als Superuser für den Azure Information Protection-Dienst entfernt.
+PS C:\WINDOWS\system32> Remove-AipServiceSuperUser -EmailAddress "ga.admin@BATestlabor.onmicrosoft.com"
+"ga.admin@BATestlabor.onmicrosoft.com" wurde als Superuser für den Azure Information Protection-Dienst entfernt.
 PS C:\WINDOWS\system32> Stop-Transcript
 **********************
 Ende der Windows PowerShell-Aufzeichnung
